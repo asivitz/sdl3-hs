@@ -122,7 +122,7 @@ import qualified Data.ByteString as BS
 import Data.ByteString.Unsafe (unsafeUseAsCStringLen)
 
 -- | Audio format specification
-type SDLAudioFormat = Word16
+type SDLAudioFormat = Word32
 
 -- | Audio device instance IDs
 type SDLAudioDeviceID = Word32
@@ -158,22 +158,22 @@ instance Storable SDLAudioSpec where
     putStrLn $ "Size: " ++ show (sizeOf (undefined :: SDLAudioSpec))
 
   -- Audio format constants
-pattern SDL_AUDIO_MASK_BITSIZE = (#{const SDL_AUDIO_MASK_BITSIZE}) :: Word16
-pattern SDL_AUDIO_MASK_FLOAT = (#{const SDL_AUDIO_MASK_FLOAT}) :: Word16
-pattern SDL_AUDIO_MASK_BIG_ENDIAN = (#{const SDL_AUDIO_MASK_BIG_ENDIAN}) :: Word16
-pattern SDL_AUDIO_MASK_SIGNED = (#{const SDL_AUDIO_MASK_SIGNED}) :: Word16
-pattern SDL_AUDIO_UNKNOWN = (#{const SDL_AUDIO_UNKNOWN}) :: Word16
-pattern SDL_AUDIO_U8 = (#{const SDL_AUDIO_U8}) :: Word16
-pattern SDL_AUDIO_S8 = (#{const SDL_AUDIO_S8}) :: Word16
-pattern SDL_AUDIO_S16LE = (#{const SDL_AUDIO_S16LE}) :: Word16
-pattern SDL_AUDIO_S16BE = (#{const SDL_AUDIO_S16BE}) :: Word16
-pattern SDL_AUDIO_S32LE = (#{const SDL_AUDIO_S32LE}) :: Word16
-pattern SDL_AUDIO_S32BE = (#{const SDL_AUDIO_S32BE}) :: Word16
-pattern SDL_AUDIO_F32LE = (#{const SDL_AUDIO_F32LE}) :: Word16
-pattern SDL_AUDIO_F32BE = (#{const SDL_AUDIO_F32BE}) :: Word16
-pattern SDL_AUDIO_S16 = (#{const SDL_AUDIO_S16}) :: Word16
-pattern SDL_AUDIO_S32 = (#{const SDL_AUDIO_S32}) :: Word16
-pattern SDL_AUDIO_F32 = (#{const SDL_AUDIO_F32}) :: Word16
+pattern SDL_AUDIO_MASK_BITSIZE = (#{const SDL_AUDIO_MASK_BITSIZE}) :: Word32
+pattern SDL_AUDIO_MASK_FLOAT = (#{const SDL_AUDIO_MASK_FLOAT}) :: Word32
+pattern SDL_AUDIO_MASK_BIG_ENDIAN = (#{const SDL_AUDIO_MASK_BIG_ENDIAN}) :: Word32
+pattern SDL_AUDIO_MASK_SIGNED = (#{const SDL_AUDIO_MASK_SIGNED}) :: Word32
+pattern SDL_AUDIO_UNKNOWN = (#{const SDL_AUDIO_UNKNOWN}) :: Word32
+pattern SDL_AUDIO_U8 = (#{const SDL_AUDIO_U8}) :: Word32
+pattern SDL_AUDIO_S8 = (#{const SDL_AUDIO_S8}) :: Word32
+pattern SDL_AUDIO_S16LE = (#{const SDL_AUDIO_S16LE}) :: Word32
+pattern SDL_AUDIO_S16BE = (#{const SDL_AUDIO_S16BE}) :: Word32
+pattern SDL_AUDIO_S32LE = (#{const SDL_AUDIO_S32LE}) :: Word32
+pattern SDL_AUDIO_S32BE = (#{const SDL_AUDIO_S32BE}) :: Word32
+pattern SDL_AUDIO_F32LE = (#{const SDL_AUDIO_F32LE}) :: Word32
+pattern SDL_AUDIO_F32BE = (#{const SDL_AUDIO_F32BE}) :: Word32
+pattern SDL_AUDIO_S16 = (#{const SDL_AUDIO_S16}) :: Word32
+pattern SDL_AUDIO_S32 = (#{const SDL_AUDIO_S32}) :: Word32
+pattern SDL_AUDIO_F32 = (#{const SDL_AUDIO_F32}) :: Word32
 
 -- Default device constants
 pattern SDL_AUDIO_DEVICE_DEFAULT_PLAYBACK = (#{const SDL_AUDIO_DEVICE_DEFAULT_PLAYBACK}) :: SDLAudioDeviceID
